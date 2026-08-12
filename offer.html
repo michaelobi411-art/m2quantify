@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockerProTrade - Investment Offers</title>
+  <meta name="description" content="StockerProTrade - cryptocurrency wallet, arbitrage and borrow platform." />
+</head>
+<body>
+  <h1>Investment Plans</h1>
+  
+  <div class="investment-plans">
+    <div class="plan">
+      <h2>Bronze</h2>
+      <p><strong>ROI:</strong> 10% per 72 Hours</p>
+      <p><strong>Min:</strong> $100</p>
+      <p><strong>Max:</strong> $4,999</p>
+      <a href="login.html"><button>Invest</button></a>
+    </div>
+    
+    <div class="plan">
+      <h2>Silver</h2>
+      <p><strong>ROI:</strong> 20% per 72 Hours</p>
+      <p><strong>Min:</strong> $5,000</p>
+      <p><strong>Max:</strong> $19,999</p>
+      <a href="login.html"><button>Invest</button></a>
+    </div>
+    
+    <div class="plan">
+      <h2>Gold</h2>
+      <p><strong>ROI:</strong> 25% per 72 Hours</p>
+      <p><strong>Min:</strong> $20,000</p>
+      <p><strong>Max:</strong> $49,999</p>
+      <a href="login.html"><button>Invest</button></a>
+    </div>
+    
+    <div class="plan">
+      <h2>Diamond</h2>
+      <p><strong>ROI:</strong> 35% per 72 Hours</p>
+      <p><strong>Min:</strong> $50,000</p>
+      <p><strong>Max:</strong> $999,999</p>
+      <a href="login.html"><button>Invest</button></a>
+    </div>
+  </div>
+  
+  <h2>Profit Calculator</h2>
+  <form id="calc-form">
+    <div>
+      <label for="planName">Choose Plan</label>
+      <select name="planName" id="changePlan" required>
+        <option value="Bronze">Bronze - 10%</option>
+        <option value="Silver">Silver - 20%</option>
+        <option value="Gold">Gold - 25%</option>
+        <option value="Diamond">Diamond - 35%</option>
+      </select>
+    </div>
+    <div>
+      <label for="amount">Investment Amount (USD)</label>
+      <input type="number" name="amount" id="planCalc-amount" placeholder="0.00" required />
+    </div>
+    <button type="submit">Calculate</button>
+  </form>
+  <div>
+    <p>Profit: <input type="text" name="profit" id="planCalc-profit" disabled /></p>
+  </div>
+</body>
+</html>

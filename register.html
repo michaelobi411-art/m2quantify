@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InvescLtd Dashboard - Register</title>
+    <meta charset="utf-8" />
+    <meta content="ie=edge" http-equiv="x-ua-compatible" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta name="description" content="InvescLtd - cryptocurrency wallet, arbitrage and borrow platform." />
+</head>
+<body>
+    <div class="auth-box-w">
+        <h1>InvescLtd</h1>
+        <h2>Create an account</h2>
+        <form id="reg-form" name="register_frm">
+            <div>
+                <label for="firstName">First Name *</label>
+                <input name="firstName" placeholder="First Name" id="firstName" type="text" required />
+            </div>
+            <div>
+                <label for="lastName">Last Name *</label>
+                <input name="lastName" placeholder="Last Name" id="lastName" type="text" required />
+            </div>
+            <div>
+                <label for="username">Username</label>
+                <input name="username" placeholder="Username" id="username" type="text" />
+            </div>
+            <div>
+                <label for="email">Email *</label>
+                <input name="email" placeholder="Email" id="email" type="email" required />
+            </div>
+            <div>
+                <label for="password">Password *</label>
+                <input name="password" placeholder="Password" id="password" type="password" required />
+            </div>
+            <div>
+                <label for="password2">Repeat Password *</label>
+                <input name="password2" placeholder="Repeat Password" id="password2" type="password" required />
+            </div>
+            <button type="submit">Register</button>
+            <p id="error-message" style="color: red;"></p>
+            <div>
+                <p><a href="login.html">Already have an account?</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
